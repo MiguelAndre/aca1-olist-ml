@@ -1,0 +1,5 @@
+{
+  "Regresi\u00f3n Log\u00edstica": 0.66,
+  "XGBoost": 0.63,
+  "Red Neuronal MLP": 0.59
+}

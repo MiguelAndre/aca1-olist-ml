@@ -1,0 +1,33 @@
+{
+  "VARS_NUM": [
+    "dias_entrega_real",
+    "dias_prometidos",
+    "dias_retraso",
+    "horas_aprobacion",
+    "dias_a_transportadora",
+    "log_precio_total",
+    "log_flete_total",
+    "ratio_flete",
+    "log_peso_total_g",
+    "log_volumen_total_cm3",
+    "log_distancia_km",
+    "n_items",
+    "n_vendedores",
+    "n_fotos_prom",
+    "largo_desc_prom",
+    "cuotas_max",
+    "n_pagos",
+    "mes_compra",
+    "dia_semana_compra"
+  ],
+  "VARS_BIN": [
+    "entregado_tarde",
+    "mismo_estado"
+  ],
+  "VARS_CAT": [
+    "categoria",
+    "customer_state",
+    "seller_state",
+    "tipo_pago"
+  ]
+}

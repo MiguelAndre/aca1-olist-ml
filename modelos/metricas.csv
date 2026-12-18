@@ -1,0 +1,8 @@
+,Accuracy,Precision,Recall,F1,ROC-AUC,PR-AUC
+Línea base,0.872,0.0,0.0,0.0,0.5,0.128
+Regresión Logística,0.809,0.345,0.544,0.422,0.756,0.427
+XGBoost,0.82,0.366,0.555,0.441,0.767,0.485
+Red Neuronal MLP,0.793,0.327,0.577,0.417,0.759,0.451
+Regresión Logística · umbral 0.66,0.869,0.488,0.432,0.459,0.756,0.427
+XGBoost · umbral 0.63,0.869,0.489,0.466,0.477,0.767,0.485
+Red Neuronal MLP · umbral 0.59,0.85,0.426,0.494,0.457,0.759,0.451
