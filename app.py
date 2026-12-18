@@ -106,7 +106,10 @@ with st.sidebar:
     )
     st.divider()
     st.markdown("**Enlaces**")
-    st.markdown("- [Repositorio en GitHub](https://github.com/)\n- [Video de sustentación](https://youtube.com/)")
+    st.markdown(
+        "- [Repositorio en GitHub](https://github.com/MiguelAndre/aca1-olist-ml)\n"
+        "- Video de sustentación (próximamente)"
+    )
     st.caption("Dataset: Brazilian E-Commerce Public Dataset by Olist (Kaggle).")
 
 # ----------------------------------------------------------------------------
