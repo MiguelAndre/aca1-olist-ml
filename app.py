@@ -97,7 +97,13 @@ with st.sidebar:
     )
     st.divider()
     st.markdown("**Integrantes**")
-    st.markdown("- (Nombre 1)\n- (Nombre 2)\n- (Nombre 3)\n- (Nombre 4)\n- (Nombre 5)")
+    st.markdown(
+        "- Adriana Marcela Guaman Rincon\n"
+        "- Miguel Andrés Hernández Lizarazo\n"
+        "- Alejandro Hurtado Benavides\n"
+        "- Diego Alejandro Morales Campos\n"
+        "- Ivan Felipe Ruiz Davila"
+    )
     st.divider()
     st.markdown("**Enlaces**")
     st.markdown("- [Repositorio en GitHub](https://github.com/)\n- [Video de sustentación](https://youtube.com/)")
