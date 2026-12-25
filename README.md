@@ -7,7 +7,7 @@ Docente: **Hamilton Rivera Flor**
 | 🔗 Enlace | |
 |---|---|
 | 🚀 **App en Streamlit** | https://aca1-olist-ml-jo5apr64lqmwj23uaafpgh.streamlit.app |
-| 🎥 **Video de sustentación** | *(próximamente)* |
+| 🎥 **Video de sustentación** | https://youtu.be/wPLlDK0mL1I |
 | 📓 **Notebook** | [`notebook/ACA1_Olist_ML.ipynb`](notebook/ACA1_Olist_ML.ipynb) |
 
 ## 👥 Integrantes

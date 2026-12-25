@@ -108,7 +108,7 @@ with st.sidebar:
     st.markdown("**Enlaces**")
     st.markdown(
         "- [Repositorio en GitHub](https://github.com/MiguelAndre/aca1-olist-ml)\n"
-        "- Video de sustentación (próximamente)"
+        "- [Video de sustentación](https://youtu.be/wPLlDK0mL1I)"
     )
     st.caption("Dataset: Brazilian E-Commerce Public Dataset by Olist (Kaggle).")
 
